@@ -1,0 +1,886 @@
+# GREENER LANDSCAPES — PREMIUM WEBSITE REDESIGN
+
+Act as a senior digital agency, award-winning website designer, UX strategist, brand identity designer, conversion copywriter, and expert front-end developer.
+
+Your task is to redesign the existing website for **Greener Landscapes**, a garden design, landscaping and construction business based in Cheltenham, Gloucestershire, England.
+
+Existing website: https://www.greener-landscapes.co.uk/
+
+Instagram: https://www.instagram.com/greenerlandscapes/
+
+Facebook: https://www.facebook.com/greenerlandscapesconstruction/
+
+Build a premium, visually distinctive, conversion-focused, single-page homepage that communicates the company's landscaping expertise, design capability, environmental approach, and construction services.
+
+The result should feel like a premium garden design and outdoor-living studio rather than a generic local gardening company.
+
+IMPORTANT: Build one complete, long-scrolling homepage only. Do not create separate pages, additional routes, or placeholder pages. All navigation should scroll to sections on the same homepage.
+
+---
+
+# 1. FIRST STEP: INSPECT THE EXISTING BRAND
+
+Before designing:
+
+- Inspect the existing website and its logo.
+- Study the existing grass-themed visual identity.
+- Review the website's photography and project gallery.
+- Extract the actual brand colours from the original logo and website assets.
+- Identify primary, secondary, accent, background, and text colours.
+- Record exact HEX values wherever they can be reliably verified.
+- Preserve the existing identity and develop it into a more polished visual system.
+
+Do not invent official brand colours.
+
+If exact HEX values cannot be verified, state that limitation and use a restrained proposed palette inspired by the original logo, clearly distinguishing proposed colours from confirmed brand colours.
+
+Do not replace the brand identity with a generic green landscaping template.
+
+# 2. BUSINESS POSITIONING
+
+The central positioning should be:
+
+**Thoughtfully Designed Gardens. Expertly Built. Naturally Better.**
+
+Greener Landscapes is a landscaping, garden design and construction business based in Cheltenham, Gloucestershire.
+
+The existing website highlights:
+
+- Garden design.
+- Landscaping and construction.
+- Environmentally conscious practices.
+- Recycling and sustainable approaches.
+- Green roofs and living walls.
+- Residential garden transformations.
+- Bespoke outdoor spaces.
+
+Its environmental approach should be a genuine differentiator, not just a decorative marketing phrase.
+
+Communicate how design, materials, construction and natural features can work together to create attractive, functional outdoor environments.
+
+Do not invent environmental certifications, carbon-neutral claims, sustainability statistics, or measurable ecological outcomes.
+
+# 3. VISUAL DIRECTION
+
+Create a premium editorial design inspired by contemporary landscape architecture studios, high-end garden designers and outdoor-living brands.
+
+The visual language should feel:
+
+- Natural.
+- Refined.
+- Architectural.
+- Premium.
+- Calm.
+- Organic.
+- Contemporary.
+- Confident.
+
+Use:
+
+- Large, immersive landscape photography.
+- Editorial typography.
+- Generous whitespace.
+- Asymmetrical image compositions.
+- Architectural grid systems.
+- Strong image-to-text balance.
+- Subtle organic shapes where appropriate.
+- Refined section transitions.
+- Beautifully presented project photography.
+- Restrained use of colour.
+
+Typography:
+
+Use an elegant editorial display typeface for major headings, paired with a highly readable modern sans-serif for body copy.
+
+Possible direction:
+- Headings: a refined serif or sophisticated editorial display font.
+- Body: Inter, DM Sans, or a similarly clean sans-serif.
+
+Choose the pairing based on the existing brand identity.
+
+Avoid:
+
+- Generic green gradients.
+- Excessive leaf illustrations.
+- Cartoon gardening icons.
+- Overused rounded-card layouts.
+- Excessive glassmorphism.
+- Cheap stock photography.
+- Repetitive sections.
+- Huge blocks of text.
+- Decorative animations that distract from the photography.
+
+The website should feel visually rich without becoming cluttered.
+
+# 4. HEADER AND NAVIGATION
+
+Create a refined navigation bar with:
+
+- Original Greener Landscapes logo.
+- Home.
+- Our Approach.
+- Services.
+- Projects.
+- About.
+- Contact.
+
+Primary CTA: **Arrange a Consultation**
+
+Use a sticky header with a subtle background transition on scroll.
+
+Desktop:
+- Spacious layout.
+- Strong logo placement.
+- Clear navigation hierarchy.
+- Distinct consultation CTA.
+
+Mobile:
+- Compact header.
+- Accessible menu.
+- Prominent contact CTA.
+- Smooth navigation to homepage sections.
+
+Do not create separate routes.
+
+# 5. HERO SECTION
+
+Create an immersive, high-impact hero using a genuine photograph of one of Greener Landscapes' completed gardens.
+
+Suggested headline:
+
+**Outdoor Spaces, Designed Around Nature.**
+
+Alternative:
+
+**Beautiful Gardens. Thoughtful Design. Lasting Craftsmanship.**
+
+Supporting copy:
+
+"From considered garden design to complete landscaping and construction, Greener Landscapes creates distinctive outdoor spaces with a focus on quality workmanship and environmentally conscious practice."
+
+Primary CTA: **Start Your Garden Project**
+
+Secondary CTA: **Explore Our Work**
+
+Design direction:
+
+- Large full-width garden photograph or sophisticated split-screen composition.
+- Strong, editorial headline.
+- Elegant text placement.
+- Subtle image movement or restrained parallax.
+- Clear CTA hierarchy.
+- Small supporting label such as "Garden Design • Landscaping • Construction".
+
+The hero must immediately communicate that this business designs and builds gardens, not simply maintains them.
+
+Do not use a generic lawn photograph as the primary visual.
+
+# 6. INTRODUCTION — MORE THAN LANDSCAPING
+
+Create an editorial introduction section that explains the company's approach.
+
+Suggested heading:
+
+**A Garden Should Be More Than an Outdoor Space.**
+
+Supporting copy:
+
+"Every garden has its own character, opportunities and challenges. We bring design thinking, practical landscaping experience and thoughtful construction together to create outdoor spaces that work beautifully for the people who use them."
+
+Explain the company's focus on:
+
+- Understanding the property.
+- Designing around the client's needs.
+- Choosing appropriate materials.
+- Creating practical outdoor spaces.
+- Incorporating natural and environmentally conscious features.
+- Delivering the project from design through construction.
+
+Use a distinctive image-and-text layout rather than a standard centred text block.
+
+# 7. SERVICES — REBUILD THE ENTIRE PRESENTATION
+
+The existing services list contains many different offerings presented with insufficient visual organisation.
+
+Replace it with clear service categories and visual pathways.
+
+Do not display a long bullet list of unrelated services.
+
+Create six premium service categories.
+
+## A. Garden Design
+
+Include confirmed capabilities such as:
+
+- Initial design concepts.
+- Conceptual sketches and mood boards.
+- Full garden design.
+- Design drawings.
+- Design development.
+- Working with an existing client-provided design.
+- Collaboration with an external designer.
+
+Explain that a considered design can help customers understand the proposed result and establish a clearer scope before construction.
+
+Suggested card heading:
+
+**Design Before the Transformation.**
+
+CTA: Explore Garden Design
+
+## B. Landscape Construction
+
+Present the company's core construction capabilities:
+
+- Complete garden landscaping.
+- Paving and patios.
+- Garden walls.
+- Dry-stone walls.
+- Fencing.
+- Decking.
+- Driveways.
+- Pergolas and gazebos.
+- Wooden structures.
+- Garden buildings.
+
+Use visually distinctive project photographs.
+
+Explain the relationship between design, materials and workmanship.
+
+Suggested heading:
+
+**Built with Care. Finished with Detail.**
+
+CTA: Discuss a Landscaping Project
+
+## C. Green Roofs and Living Walls
+
+Give this category special visual prominence because it is a distinctive capability.
+
+Include:
+
+- Domestic green roofs.
+- Living walls.
+- Green roof design.
+- Green roof construction.
+- Natural and planted features.
+
+The existing website describes Daniel as having substantial experience in the green roof industry, including design, planning and construction management of UK projects.
+
+Retain only claims that the business can substantiate.
+
+Use strong architectural photography of actual green roofs and living walls wherever available.
+
+Suggested heading:
+
+**Bring Nature into the Architecture.**
+
+CTA: Explore Green Roofs and Living Walls
+
+## D. Lawns and Natural Landscapes
+
+Include:
+
+- Natural lawns.
+- Artificial lawns.
+- Wildflower meadows.
+- Natural planting features.
+
+Explain the differences between these options in customer-friendly language.
+
+Use photography that clearly shows the finished landscape.
+
+Suggested heading:
+
+**Natural Spaces with Room to Grow.**
+
+CTA: Discuss Your Garden
+
+## E. Water Features and Natural Environments
+
+Include the confirmed capabilities:
+
+- Water features.
+- Ponds.
+- Lakes.
+- Natural swimming pools.
+
+Give this category a distinctive visual treatment with water and landscape photography.
+
+Do not imply that all water installations are identical or that every feature is suitable for every property.
+
+Suggested heading:
+
+**Create a More Natural Escape.**
+
+CTA: Explore Water Features
+
+## F. Outdoor Structures and Finishing Details
+
+Include:
+
+- Pergolas.
+- Gazebos.
+- Garden buildings.
+- Wooden structures.
+- Garden lighting and electrics.
+- Tree felling, where appropriate.
+
+Present these as complementary elements that help complete an outdoor environment.
+
+Suggested heading:
+
+**The Details That Complete the Garden.**
+
+CTA: Plan Your Outdoor Space
+
+Each service category must have:
+
+- A strong image.
+- Clear heading.
+- Concise customer-focused description.
+- Relevant service examples.
+- A dedicated enquiry CTA.
+
+Avoid giving every service equal visual weight. Give garden design, landscape construction, and green roofs/living walls the strongest visual presence.
+
+# 8. FEATURED PROJECTS — VISUAL PORTFOLIO
+
+The existing website includes project pages and a gallery. Use these as the primary source of real project material.
+
+Create a premium portfolio section with the heading:
+
+**Spaces We've Brought to Life.**
+
+Showcase genuine completed work.
+
+Existing project/location categories include:
+
+- Bishop's Cleeve.
+- Leckhampton.
+- Horsley.
+- Cheltenham.
+- Andoversford.
+- Moreton-in-Marsh.
+- Charlton Kings.
+- Thrupp.
+
+Inspect the existing project pages and use the actual photographs and project details associated with each.
+
+Do not invent project names, descriptions, budgets, materials or outcomes.
+
+Portfolio design:
+
+- Large editorial image grid.
+- Asymmetrical layouts.
+- Strong image cropping.
+- Clear project labels.
+- Elegant hover transitions.
+- Optional image lightbox.
+- A clear link or CTA to enquire about similar work.
+
+Where actual project details are available, include:
+
+- Location.
+- Project type.
+- Main landscaping features.
+- Design or construction details.
+
+Do not turn the portfolio into a generic collection of stock garden photographs.
+
+Real completed work must remain the visual centrepiece.
+
+# 9. THE ENVIRONMENTAL APPROACH
+
+Create a dedicated section explaining the company's environmental philosophy.
+
+Suggested heading:
+
+**Landscaping with a Lighter Footprint.**
+
+The existing business describes a focus on recycling and environmentally friendly practices.
+
+Use this as a central part of the brand identity.
+
+Explore the following themes where supported by actual business practices:
+
+- Recycling materials.
+- Responsible material choices.
+- Reuse and repurposing.
+- Natural planting.
+- Wildflower meadows.
+- Green roofs.
+- Living walls.
+- Biodiversity-conscious garden features.
+- Natural swimming ponds.
+
+Use a distinctive visual design, perhaps combining close-up natural textures with architectural garden imagery.
+
+Important:
+
+Do not invent specific recycling percentages, environmental certifications, carbon savings, wildlife statistics or sustainability performance claims.
+
+Keep the language practical and honest.
+
+# 10. ABOUT DANIEL — FOUNDER STORY
+
+Create a strong founder section featuring Daniel.
+
+Use the existing founder photograph if it is suitable and available.
+
+The current website explains that Daniel began his career as an engineer before moving into garden maintenance, working on larger estates and private schools, and developing into landscape design, construction and the green roof industry.
+
+Use this genuine background to tell a more personal story.
+
+Suggested heading:
+
+**Meet Daniel. The Person Behind the Landscapes.**
+
+Explain:
+
+- His transition from engineering to outdoor work.
+- His early experience maintaining gardens.
+- His development into design and construction.
+- His involvement in the green roof industry.
+- His continuing interest in creating outdoor spaces.
+- His focus on environmental practice and workmanship.
+
+Keep the story concise and engaging.
+
+Do not invent additional personal details or qualifications.
+
+# 11. EXPERIENCE, QUALIFICATIONS AND CREDIBILITY
+
+The current website contains inconsistent experience claims.
+
+The homepage says:
+
+- "25+ years of experience."
+- "30 years experience."
+
+The services page and founder biography also refer to 30 years.
+
+Before publishing the redesign:
+
+1. Confirm the correct experience figure with Daniel.
+2. Determine whether the claim refers to Daniel's individual experience, the company's trading history, or combined team experience.
+3. Use one accurate statement consistently.
+4. Remove the conflicting version from all sections.
+
+Do not automatically publish "30 years" just because it appears more frequently.
+
+The website also mentions:
+
+- NPTC qualifications.
+- City & Guilds qualifications.
+- LANTRA qualifications.
+- Fully insured work.
+
+Verify the precise qualification wording, who holds each qualification, and current insurance status.
+
+Do not imply every team member holds every qualification.
+
+Create a polished credentials section using only verified information.
+
+# 12. AWARDS AND TRUST SIGNALS
+
+The existing homepage claims:
+
+- RHS Gold Medal.
+- RHS Best Artisan Garden 2026.
+- Highly Commended for Environmental Innovation.
+- 10/10 Checkatrade workmanship rating.
+- 100% quote accuracy.
+- Five-year quality guarantee.
+- Fully insured.
+- VAT registered.
+
+These claims can strengthen the website, but verify the exact award titles, award year, current review source, guarantee terms and business registration details before publication.
+
+Do not create fake award graphics or use unauthorised award logos.
+
+Do not present a Checkatrade rating as a current live rating without verifying the current profile and score.
+
+Use a refined trust section with a small number of well-supported credentials.
+
+Do not fill the page with excessive badges.
+
+# 13. CUSTOMER TESTIMONIALS
+
+The existing website includes customer testimonials describing:
+
+- Garden transformations.
+- Communication.
+- Professionalism.
+- Design collaboration.
+- Workmanship.
+- Reliability.
+- Consideration for neighbours.
+- Attention to the final result.
+
+Use genuine existing testimonials only.
+
+Do not fabricate customer names, photographs, ratings or additional reviews.
+
+Design the section as an elegant editorial testimonial experience.
+
+Use:
+
+- Large readable quotation text.
+- Subtle typography.
+- Clear rating attribution where verified.
+- Restrained transitions.
+
+Suggested heading:
+
+**The Experience Matters as Much as the Result.**
+
+# 14. THE PROJECT PROCESS
+
+Explain the customer journey in four clear stages.
+
+**01 — Initial Conversation**
+
+Understand the customer's ideas, property, requirements and priorities.
+
+**02 — Design and Planning**
+
+Develop an appropriate concept or design, depending on the project's scope.
+
+**03 — Quotation and Preparation**
+
+Define the work, materials and project scope before construction begins.
+
+**04 — Construction and Completion**
+
+Carry out the agreed work and complete the outdoor space.
+
+Make clear that smaller projects may need a simpler process than larger design-led projects.
+
+Do not invent guaranteed timelines, response times or project durations.
+
+# 15. SERVICE AREA — IMPORTANT CONSISTENCY FIX
+
+The existing website contains conflicting service-area information.
+
+Some sections say:
+
+"Within a 30-mile radius of Cheltenham."
+
+Other sections list a much wider collection of locations, including:
+
+- Cheltenham.
+- Gloucester.
+- Stroud.
+- Worcester.
+- Wales.
+- Wiltshire.
+- Swindon.
+- Herefordshire.
+- West Midlands.
+- London.
+- Cirencester.
+- Evesham.
+- Pershore.
+- Hereford.
+- Tewkesbury.
+- Ledbury.
+- Malvern.
+
+The locations page also identifies the business as based in Pittville, Cheltenham.
+
+Do not publish all these locations automatically.
+
+Before launch:
+
+- Confirm the company's actual operating base.
+- Confirm whether the 30-mile radius is still accurate.
+- Confirm which areas are regularly served.
+- Establish whether distant locations are considered for larger projects only.
+- Remove locations that are no longer served.
+- Use consistent service-area information across the homepage, footer, contact section and structured data.
+
+Recommended presentation:
+
+**Based in Cheltenham. Creating Gardens Across Gloucestershire and Beyond.**
+
+Use only if confirmed.
+
+Present the verified locations in a clean, compact section rather than an excessively long SEO list.
+
+Do not claim a physical office visitors can attend unless this is confirmed.
+
+# 16. FIVE-YEAR QUALITY GUARANTEE
+
+The existing website advertises a five-year quality guarantee, and its terms page describes a five-year workmanship warranty subject to maintenance conditions and other exclusions.
+
+Do not reduce this to an unconditional promise.
+
+Create a clear, professional trust section that:
+
+- States the guarantee only after the business confirms the current policy.
+- Distinguishes workmanship from natural material changes.
+- Explains that plants and living materials require appropriate maintenance.
+- Does not imply every product or material is covered in the same way.
+- Links to the applicable full terms where available.
+
+Suggested heading:
+
+**Workmanship You Can Feel Confident In.**
+
+Avoid claiming that every possible issue is covered for five years.
+
+# 17. CONTACT AND CONSULTATION SECTION
+
+Create a premium final conversion section.
+
+Suggested heading:
+
+**Let's Create Something Beautiful Outdoors.**
+
+Supporting copy:
+
+"Whether you're considering a complete garden transformation, a new patio, a green roof or a more natural outdoor environment, tell us about your project and arrange an initial conversation."
+
+Use the existing published contact details, subject to owner verification:
+
+Phone: 07955 269617
+
+Email: info@greener-landscapes.co.uk
+
+Create a structured enquiry form with:
+
+- Name.
+- Email address.
+- Phone number.
+- Project location or postcode.
+- Type of project.
+- Approximate project requirements.
+- Preferred consultation method.
+- Message.
+- Optional photo upload, if supported.
+
+Project type selector should include the confirmed main categories:
+
+- Garden design.
+- Full landscaping.
+- Paving and patios.
+- Fencing and decking.
+- Green roofs and living walls.
+- Lawns and planting.
+- Water features.
+- Other landscaping project.
+
+CTA: **Arrange My Consultation**
+
+The form must be properly validated and connected to a real submission endpoint.
+
+Do not create a fake form that only displays a success message without sending the enquiry.
+
+# 18. FOOTER
+
+Create an elegant, structured footer containing:
+
+- Original Greener Landscapes logo.
+- Short business description.
+- Main service categories.
+- Homepage section links.
+- Confirmed service area.
+- Phone number.
+- Email address.
+- Instagram.
+- Facebook.
+- Privacy policy.
+- Terms and conditions.
+- Copyright information.
+
+Keep contact details consistent with the contact section.
+
+# 19. COPYWRITING AND PROOFREADING
+
+Rewrite and proofread the entire website.
+
+Use natural British English.
+
+Correct existing grammar and spelling problems, including awkward wording, incorrect sentence structures, inconsistent capitalisation and punctuation.
+
+Examples of the type of problems to correct include:
+
+- "dependant" where "dependent" is intended.
+- "renown" where "renowned" is intended.
+- Incorrect sentence construction.
+- Repeated descriptions.
+- Inconsistent terminology.
+- Poorly structured service paragraphs.
+
+Copywriting requirements:
+
+- Human, confident and professional.
+- Specific to garden design and landscaping.
+- Clear to homeowners.
+- Free from unnecessary jargon.
+- Short, readable paragraphs.
+- Strong section headings.
+- No keyword stuffing.
+- No exaggerated promises.
+- No repetitive AI-sounding language.
+
+Do not use generic filler such as "transform your outdoor oasis" in every section.
+
+Make every section communicate something useful.
+
+# 20. MOTION AND INTERACTION
+
+Add restrained, premium interactions:
+
+- Smooth scroll navigation.
+- Subtle image reveals.
+- Gentle parallax on selected large photographs.
+- Elegant service-card transitions.
+- Project-gallery hover states.
+- Refined CTA hover effects.
+- Smooth testimonial transitions.
+- Subtle sticky-header changes.
+
+Motion should feel natural and editorial.
+
+Avoid:
+
+- Excessive bouncing elements.
+- Continuous animations everywhere.
+- Large animated backgrounds.
+- Unnecessary 3D effects.
+- Motion that interferes with reading.
+
+Respect reduced-motion preferences.
+
+# 21. RESPONSIVE DESIGN
+
+Build for:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Mobile requirements:
+
+- Compact navigation.
+- Readable typography.
+- Properly cropped project images.
+- Comfortable spacing.
+- Accessible touch targets.
+- Simple service navigation.
+- Easy-to-complete enquiry form.
+- No horizontal overflow.
+- Fast image loading.
+
+Do not simply shrink the desktop design. Recompose layouts intentionally for mobile.
+
+# 22. IMAGE QUALITY AND PERFORMANCE — MANDATORY
+
+Use genuine Greener Landscapes photography wherever available.
+
+The existing website and project gallery should be the primary image sources.
+
+Prioritise:
+
+- Completed garden transformations.
+- Patios and paving.
+- Garden construction.
+- Green roofs.
+- Living walls.
+- Water features.
+- Natural swimming pools.
+- Pergolas and outdoor structures.
+- Garden design details.
+- Daniel's genuine founder photograph.
+
+Do not represent generated or stock images as actual completed company projects.
+
+Image optimisation requirements:
+
+- Use WebP or AVIF where supported.
+- Compress images without visible quality loss.
+- Resize images to their actual display dimensions.
+- Implement responsive `srcset` and `sizes`.
+- Lazy-load below-the-fold images.
+- Do not lazy-load the main hero image.
+- Prioritise only the actual Largest Contentful Paint image.
+- Set image width, height or aspect ratio to prevent layout shifts.
+- Use appropriately sized gallery thumbnails.
+- Load full-resolution images only when required.
+- Avoid downloading oversized images for small cards.
+- Avoid duplicate image downloads.
+- Use CDN image transformations where available.
+- Test performance on mobile and slower connections.
+
+Do not sacrifice image quality or performance for unnecessary visual effects.
+
+# 23. SEO AND TECHNICAL IMPLEMENTATION
+
+Implement:
+
+- Semantic HTML.
+- One clear H1.
+- Logical H2 and H3 structure.
+- Descriptive page title.
+- Compelling meta description.
+- Descriptive image alt text.
+- Accessible navigation.
+- Keyboard-accessible controls.
+- Proper form labels.
+- Open Graph metadata.
+- Canonical URL.
+- Local SEO copy using confirmed service areas.
+- Appropriate LocalBusiness or LandscapingBusiness structured data, if supported.
+- Fast page loading.
+- Reduced-motion support.
+- Clean responsive CSS.
+- No broken links.
+- No console errors.
+
+Only include verified business details in structured data.
+
+Do not add every possible service area simply to target more keywords.
+
+# 24. FINAL QUALITY CONTROL
+
+Before completing the redesign, check:
+
+- The original brand identity has been preserved.
+- The visual design feels premium and distinctive.
+- The hero communicates garden design and construction.
+- Services have been organised into clear customer pathways.
+- Green roofs and living walls receive appropriate prominence.
+- Real projects are showcased effectively.
+- Daniel's founder story is presented accurately.
+- Experience claims have been reconciled.
+- Qualification claims are accurate.
+- Award claims have been verified.
+- Service-area information is consistent.
+- The five-year guarantee is represented accurately.
+- Existing testimonials are used without fabrication.
+- Contact details are correct.
+- All copy has been proofread.
+- The enquiry form works.
+- Mobile layouts are fully responsive.
+- Images are optimised.
+- Animations are restrained.
+- No invented business claims have been added.
+
+# FINAL CREATIVE DIRECTION
+
+Create a website that makes Greener Landscapes look like a specialist garden design and landscape construction studio with a distinctive environmental philosophy.
+
+The visual experience should be led by real project photography, sophisticated typography, strong composition and clear service pathways.
+
+The website should communicate three things immediately:
+
+1. Greener Landscapes can design and construct complete outdoor environments.
+2. The company has specialist experience in green roofs, living walls and environmentally conscious landscaping.
+3. Customers can see real examples of the work and easily arrange a consultation.
+
+Do not make the website look like a generic gardening service.
+
+Build a cohesive, premium, visually memorable experience while keeping every business claim accurate.

@@ -1,0 +1,6 @@
+{
+  "name": "Greener Landscapes — Cheltenham Garden Design & Construction",
+  "description": "Thoughtfully designed gardens, landscape construction, green roofs, living walls and environmentally conscious outdoor spaces in Cheltenham and Gloucestershire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
